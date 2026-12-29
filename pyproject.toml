@@ -1,0 +1,19 @@
+[project]
+name = "airsense-ai"
+version = "0.1.0"
+description = "Prediksi PM2.5 Beijing dengan FNN dan Random Forest"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "streamlit>=1.35",
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "joblib>=1.3",
+]
+
+[tool.pdm]
+distribution = false
+
+[tool.pdm.scripts]
+train = "python train.py"
+app = "streamlit run app.py"
